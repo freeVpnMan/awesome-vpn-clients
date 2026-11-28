@@ -135,7 +135,9 @@ Legend: **OSS** = source on GitHub. **Closed** = binary only. **Free** = no app 
 | **Tunnelblick**            | macOS                                   | OpenVPN                      | Free                | OSS         | [tunnelblick.net](https://tunnelblick.net/)                                 | macOS OpenVPN GUI                     |
 | **Outline Client**         | Windows, macOS, Linux, Android, iOS     | Shadowsocks                  | Free                | OSS         | [getoutline.org](https://getoutline.org/)                                   | Jigsaw Outline access keys            |
 | **Amnezia VPN**            | Windows, macOS, Linux, Android, iOS     | WG, OpenVPN, Xray, AmneziaWG | Free app            | OSS         | [GitHub](https://github.com/amnezia-vpn/amnezia-client)                     | Self-host on your VPS from the app    |
-| **Mobile SSH**             | Android                                 | Multi                        | Free                | Closed      | [Google Play](https://play.google.com/store/apps/details?id=io.github.mobile_ssh) | Own SSH servers and WireGuard, Shadowsocks, or OpenVPN profiles |
+| **Mobile SSH**             | Android                                 | Multi                        | Free                | Closed      | [Google Play](https://play.google.com/store/apps/details?id=io.github.mobile_ssh) 
+| **NodeFlowPC**             | Windows                                 | Xray, sing-box               | Free                | OSS         | [GitHub](https://github.com/gryuser/nodeflowpc)                             | Port-first multi-port local proxy GUI |
+| Own SSH servers and WireGuard, Shadowsocks, or OpenVPN profiles |
 
 GitHub star counts change. Use the shields on each project page. As of August 2026, v2rayN and Clash Verge Rev are the two largest desktop GUIs in this class.
 
@@ -165,6 +167,7 @@ Values are typical current support in stable builds. Cores and plugins change. C
 | OpenVPN Connect        | No    | No      | No      | No          | No        | No      | No      | No        | Yes     |
 | Outline Client         | No    | No      | No      | Yes         | No        | No      | No      | No        | No      |
 | Amnezia VPN            | Yes   | Limited | Limited | Yes         | Limited   | No      | Yes     | Yes       | Yes     |
+| NodeFlowPC             | Yes   | Yes     | Yes     | Yes         | No        | No      | Yes     | No        | No      |
 
 "Limited" means support exists in some builds, via a plugin, or only for a subset of parameters. Treat it as "verify in the app", not as a guarantee.
 
@@ -189,6 +192,7 @@ Values are typical current support in stable builds. Cores and plugins change. C
 | OpenVPN Connect | No (.ovpn)       | Limited   | Yes               | Limited               | Limited           | No                | TCP helps on strict networks     |
 | Outline         | Access key       | Yes       | Yes               | No                    | No                | No                | One key, one server              |
 | Amnezia         | Self-host wizard | Yes       | Yes               | Split / app           | Yes               | Protocol picker   | Deploys Docker on your VPS       |
+| NodeFlowPC      | Yes              | No        | No                | Port-first            | Per-port          | No                | Persistent local HTTP/SOCKS5 ports |
 
 ## Best VPN client by platform
 
@@ -206,6 +210,7 @@ Values are typical current support in stable builds. Cores and plugins change. C
 | 8    | Karing          | [karing.app](https://karing.app) / [GitHub](https://github.com/KaringX/karing)                                | Clash rules + sing-box               |
 | 9    | WireGuard       | [download.wireguard.com](https://download.wireguard.com/windows-client/)                                      | WG only                              |
 | 10   | OpenVPN Connect | [openvpn.net](https://openvpn.net/client/)                                                                    | .ovpn only                           |
+| 11   | NodeFlowPC      | [Releases](https://github.com/gryuser/nodeflowpc/releases)                                                    | Port-first multi-port Xray/sing-box  |
 
 Need Visual C++ runtimes if a Qt or C++ GUI fails to start. Download runtimes from Microsoft, not from a "DLL pack" site.
 
@@ -889,6 +894,14 @@ GitHub topics: `awesome-list` `vpn` `vpn-client` `proxy-client` `v2ray` `vless` 
       "url": "https://github.com/hiddify/hiddify-app",
       "platforms": ["steam-deck"],
       "cores": ["sing-box"],
+      "price": "free",
+      "oss": true
+    },
+    {
+      "id": "nodeflowpc",
+      "url": "https://github.com/gryuser/nodeflowpc",
+      "platforms": ["windows"],
+      "cores": ["xray", "sing-box"],
       "price": "free",
       "oss": true
     }
