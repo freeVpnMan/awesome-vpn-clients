@@ -293,6 +293,7 @@ This list will not tell you how to skip an App Store payment. That is theft of t
 | Happ      | [Play](https://play.google.com/store/apps/details?id=com.happproxy) | Built for TV remote       |
 | v2rayNG   | [GitHub](https://github.com/2dust/v2rayNG/releases)                 | Import from QR screenshot |
 | WireGuard | Play / sideload official                                            | If you have a WG peer     |
+| TunXBox   | [Releases](https://github.com/LeonidYasin/TunXBox/releases)           | TV remote UI, QR/LAN, ByeDPI |
 
 Generate a QR from your subscription on a phone, then scan it on the TV app. Do not photograph configs that include private keys and then post them publicly.
 
