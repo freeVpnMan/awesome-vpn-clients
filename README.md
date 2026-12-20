@@ -268,6 +268,7 @@ This list will not tell you how to skip an App Store payment. That is theft of t
 | Tunnelblick     | [tunnelblick.net](https://tunnelblick.net/)                                                                                             | OpenVPN                 |
 | WireGuard       | Mac App Store                                                                                                                           | Official                |
 | Outline         | [getoutline.org](https://getoutline.org/)                                                                                               | SS / Outline            |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ### Linux
 
