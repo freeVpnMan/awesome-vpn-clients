@@ -136,6 +136,7 @@ Legend: **OSS** = source on GitHub. **Closed** = binary only. **Free** = no app 
 | **Outline Client**         | Windows, macOS, Linux, Android, iOS     | Shadowsocks                  | Free                | OSS         | [getoutline.org](https://getoutline.org/)                                   | Jigsaw Outline access keys            |
 | **Amnezia VPN**            | Windows, macOS, Linux, Android, iOS     | WG, OpenVPN, Xray, AmneziaWG | Free app            | OSS         | [GitHub](https://github.com/amnezia-vpn/amnezia-client)                     | Self-host on your VPS from the app    |
 | **Mobile SSH**             | Android                                 | Multi                        | Free                | Closed      | [Google Play](https://play.google.com/store/apps/details?id=io.github.mobile_ssh) | Own SSH servers and WireGuard, Shadowsocks, or OpenVPN profiles |
+| **WallWeb VPN** | Android, Windows | MASQUE/WARP, Tor, VPN Gate, BeINet | Free | OSS (AGPL-3.0) | [GitHub](https://github.com/feri437/WallWeb) | One-tap free VPN, no account or configs to import |
 
 GitHub star counts change. Use the shields on each project page. As of August 2026, v2rayN and Clash Verge Rev are the two largest desktop GUIs in this class.
 
