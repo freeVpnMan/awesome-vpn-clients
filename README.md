@@ -136,6 +136,7 @@ Legend: **OSS** = source on GitHub. **Closed** = binary only. **Free** = no app 
 | **Outline Client**         | Windows, macOS, Linux, Android, iOS     | Shadowsocks                  | Free                | OSS         | [getoutline.org](https://getoutline.org/)                                   | Jigsaw Outline access keys            |
 | **Amnezia VPN**            | Windows, macOS, Linux, Android, iOS     | WG, OpenVPN, Xray, AmneziaWG | Free app            | OSS         | [GitHub](https://github.com/amnezia-vpn/amnezia-client)                     | Self-host on your VPS from the app    |
 | **Mobile SSH**             | Android                                 | Multi                        | Free                | Closed      | [Google Play](https://play.google.com/store/apps/details?id=io.github.mobile_ssh) | Own SSH servers and WireGuard, Shadowsocks, or OpenVPN profiles |
+| **xrayGOUI**               | Windows, Linux                          | Xray, AmneziaWG              | Free                | OSS         | [GitHub](https://github.com/pahaone/xrayGOUI)                               | Portable zero-install Xray web UI     |
 
 GitHub star counts change. Use the shields on each project page. As of August 2026, v2rayN and Clash Verge Rev are the two largest desktop GUIs in this class.
 
@@ -165,6 +166,7 @@ Values are typical current support in stable builds. Cores and plugins change. C
 | OpenVPN Connect        | No    | No      | No      | No          | No        | No      | No      | No        | Yes     |
 | Outline Client         | No    | No      | No      | Yes         | No        | No      | No      | No        | No      |
 | Amnezia VPN            | Yes   | Limited | Limited | Yes         | Limited   | No      | Yes     | Yes       | Yes     |
+| xrayGOUI               | Yes   | Yes     | Yes     | Yes         | Yes       | No      | Yes     | Limited   | No      |
 
 "Limited" means support exists in some builds, via a plugin, or only for a subset of parameters. Treat it as "verify in the app", not as a guarantee.
 
@@ -189,6 +191,7 @@ Values are typical current support in stable builds. Cores and plugins change. C
 | OpenVPN Connect | No (.ovpn)       | Limited   | Yes               | Limited               | Limited           | No                | TCP helps on strict networks     |
 | Outline         | Access key       | Yes       | Yes               | No                    | No                | No                | One key, one server              |
 | Amnezia         | Self-host wizard | Yes       | Yes               | Split / app           | Yes               | Protocol picker   | Deploys Docker on your VPS       |
+| xrayGOUI        | Yes              | No        | System proxy only | Yes                   | Rules only        | No (speed test)   | Portable folder, web UI; AWG     |
 
 ## Best VPN client by platform
 
@@ -206,6 +209,7 @@ Values are typical current support in stable builds. Cores and plugins change. C
 | 8    | Karing          | [karing.app](https://karing.app) / [GitHub](https://github.com/KaringX/karing)                                | Clash rules + sing-box               |
 | 9    | WireGuard       | [download.wireguard.com](https://download.wireguard.com/windows-client/)                                      | WG only                              |
 | 10   | OpenVPN Connect | [openvpn.net](https://openvpn.net/client/)                                                                    | .ovpn only                           |
+| 11   | xrayGOUI        | [Releases](https://github.com/pahaone/xrayGOUI/releases)                                                      | Portable, web UI, Xray + AmneziaWG   |
 
 Need Visual C++ runtimes if a Qt or C++ GUI fails to start. Download runtimes from Microsoft, not from a "DLL pack" site.
 
@@ -285,6 +289,7 @@ This list will not tell you how to skip an App Store payment. That is theft of t
 | WireGuard       | distro package `wireguard-tools`                                                                      | `wg-quick`                               |
 | OpenVPN         | distro package `openvpn`                                                                              | Official APT repo on Debian/Ubuntu       |
 | Outline         | [getoutline.org](https://getoutline.org/)                                                             | Electron                                 |
+| xrayGOUI        | [Releases](https://github.com/pahaone/xrayGOUI/releases)                                              | Portable zip, web UI on `127.0.0.1:8899` |
 
 ### Android TV
 
@@ -889,6 +894,14 @@ GitHub topics: `awesome-list` `vpn` `vpn-client` `proxy-client` `v2ray` `vless` 
       "url": "https://github.com/hiddify/hiddify-app",
       "platforms": ["steam-deck"],
       "cores": ["sing-box"],
+      "price": "free",
+      "oss": true
+    },
+    {
+      "id": "xraygoui",
+      "url": "https://github.com/pahaone/xrayGOUI",
+      "platforms": ["windows", "linux"],
+      "cores": ["xray", "amneziawg"],
       "price": "free",
       "oss": true
     }
